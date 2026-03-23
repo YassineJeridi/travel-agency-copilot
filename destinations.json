@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1,
+        "name": "Sidi Bou Said",
+        "location": "Tunis Governorate",
+        "image": "https://images.unsplash.com/photo-1585870123995-e7bfc1d38672?w=800",
+        "description": "A picturesque cliff-side Mediterranean village with stunning blue and white architecture overlooking the bay.",
+        "rating": 4.9,
+        "price": 79,
+        "badge": "Popular"
+    },
+    {
+        "id": 2,
+        "name": "Sahara Desert",
+        "location": "Southern Tunisia",
+        "image": "https://images.unsplash.com/photo-1609137144813-7d9921338f24?w=800",
+        "description": "Experience the golden dunes, camel rides, and unforgettable starry nights in the vast Sahara Desert.",
+        "rating": 5.0,
+        "price": 299,
+        "badge": "Featured"
+    },
+    {
+        "id": 3,
+        "name": "Ancient Carthage",
+        "location": "Tunis",
+        "image": "https://images.unsplash.com/photo-1583036691658-125d7d9537bc?w=800",
+        "description": "Explore the ruins of the ancient Phoenician city-state that rivaled Rome, with breathtaking historical sites.",
+        "rating": 4.8,
+        "price": 65,
+        "badge": "Historic"
+    },
+    {
+        "id": 4,
+        "name": "Djerba Island",
+        "location": "Mediterranean Sea",
+        "image": "https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?w=800",
+        "description": "A beautiful island paradise with pristine beaches, ancient synagogues, and charming villages.",
+        "rating": 4.7,
+        "price": 189,
+        "badge": "Beach"
+    },
+    {
+        "id": 5,
+        "name": "Medina of Tunis",
+        "location": "Tunis",
+        "image": "https://images.unsplash.com/photo-1548013146-72479768bada?w=800",
+        "description": "A UNESCO World Heritage site with labyrinthine souks, mosques, and traditional Tunisian architecture.",
+        "rating": 4.6,
+        "price": 45,
+        "badge": "Cultural"
+    },
+    {
+        "id": 6,
+        "name": "Matmata",
+        "location": "Gabes Governorate",
+        "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800",
+        "description": "Famous for its unique underground troglodyte homes, featured in Star Wars filming locations.",
+        "rating": 4.5,
+        "price": 95,
+        "badge": "Unique"
+    },
+    {
+        "id": 7,
+        "name": "Tozeur Oasis",
+        "location": "Tozeur",
+        "image": "https://images.unsplash.com/photo-1591825729269-caeb344f6df2?w=800",
+        "description": "A lush desert oasis with over 200,000 palm trees, natural springs, and stunning brick architecture.",
+        "rating": 4.7,
+        "price": 119,
+        "badge": "Nature"
+    },
+    {
+        "id": 8,
+        "name": "El Jem Amphitheatre",
+        "location": "El Jem",
+        "image": "https://images.unsplash.com/photo-1580837119756-563d608dd119?w=800",
+        "description": "One of the best-preserved Roman amphitheatres in the world, rivaling the Colosseum in grandeur.",
+        "rating": 4.9,
+        "price": 55,
+        "badge": "UNESCO"
+    },
+    {
+        "id": 9,
+        "name": "Hammamet Beach",
+        "location": "Hammamet",
+        "image": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800",
+        "description": "Tunisia's premier beach resort destination with crystal-clear waters and luxurious accommodations.",
+        "rating": 4.6,
+        "price": 149,
+        "badge": "Resort"
+    }
+]

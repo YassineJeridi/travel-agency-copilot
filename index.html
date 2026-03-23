@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tunisia Travels - Discover the Beauty of Tunisia</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <i class="fas fa-plane-departure"></i>
+            <p>Loading Your Journey...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-globe-africa"></i>
+                <span>Tunisia<span class="highlight">Travels</span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#destinations" class="nav-link">Destinations</a></li>
+                <li><a href="#packages" class="nav-link">Packages</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn-search" id="searchBtn"><i class="fas fa-search"></i></button>
+                <button class="btn-primary">Book Now</button>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-content">
+            <button class="close-search" id="closeSearch"><i class="fas fa-times"></i></button>
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search destinations, packages, experiences...">
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1591825729269-caeb344f6df2?w=1920')">
+                <div class="hero-content">
+                    <h1 class="hero-title" data-aos="fade-up">Discover the Magic of Tunisia</h1>
+                    <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="100">From Sahara Deserts to Mediterranean Coastlines</p>
+                    <div class="hero-buttons" data-aos="fade-up" data-aos-delay="200">
+                        <button class="btn-hero btn-primary">Explore Now</button>
+                        <button class="btn-hero btn-secondary"><i class="fas fa-play-circle"></i> Watch Video</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-nav">
+            <button class="hero-prev"><i class="fas fa-chevron-left"></i></button>
+            <button class="hero-next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- Quick Search Section -->
+    <section class="quick-search">
+        <div class="container">
+            <div class="search-card">
+                <div class="search-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <label>Destination</label>
+                        <select>
+                            <option>Select destination</option>
+                            <option>Tunis</option>
+                            <option>Sidi Bou Said</option>
+                            <option>Sahara Desert</option>
+                            <option>Djerba</option>
+                            <option>Carthage</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="search-item">
+                    <i class="fas fa-calendar-alt"></i>
+                    <div>
+                        <label>Check In</label>
+                        <input type="date">
+                    </div>
+                </div>
+                <div class="search-item">
+                    <i class="fas fa-calendar-alt"></i>
+                    <div>
+                        <label>Check Out</label>
+                        <input type="date">
+                    </div>
+                </div>
+                <div class="search-item">
+                    <i class="fas fa-users"></i>
+                    <div>
+                        <label>Travelers</label>
+                        <select>
+                            <option>1 Traveler</option>
+                            <option>2 Travelers</option>
+                            <option>3+ Travelers</option>
+                        </select>
+                    </div>
+                </div>
+                <button class="btn-search-submit">
+                    <i class="fas fa-search"></i> Search
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Destinations -->
+    <section class="destinations" id="destinations">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Popular Destinations</span>
+                <h2 class="section-title">Explore Tunisia's Hidden Gems</h2>
+                <p class="section-description">Discover the most beautiful and historic places in Tunisia</p>
+            </div>
+            <div class="destinations-grid" id="destinationsGrid">
+                <!-- Destinations will be loaded from JSON -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Travel Packages -->
+    <section class="packages" id="packages">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Travel Packages</span>
+                <h2 class="section-title">Curated Experiences for You</h2>
+                <p class="section-description">Handpicked packages designed for unforgettable journeys</p>
+            </div>
+            <div class="packages-filter">
+                <button class="filter-btn active" data-filter="all">All Packages</button>
+                <button class="filter-btn" data-filter="adventure">Adventure</button>
+                <button class="filter-btn" data-filter="cultural">Cultural</button>
+                <button class="filter-btn" data-filter="relaxation">Relaxation</button>
+                <button class="filter-btn" data-filter="luxury">Luxury</button>
+            </div>
+            <div class="packages-grid" id="packagesGrid">
+                <!-- Packages will be loaded from JSON -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Why Choose Us</span>
+                <h2 class="section-title">Your Trusted Travel Partner</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>15+ Years Experience</h3>
+                    <p>Expert guides with deep knowledge of Tunisian culture and history</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Safe & Secure</h3>
+                    <p>Your safety is our priority with 24/7 support and insurance</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tags"></i>
+                    </div>
+                    <h3>Best Prices</h3>
+                    <p>Competitive rates with no hidden fees, guaranteed</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Local Expertise</h3>
+                    <p>Authentic experiences curated by Tunisian travel experts</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">What Our Travelers Say</h2>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"An absolutely unforgettable experience! The Sahara desert tour was magical, and our guide was incredibly knowledgeable. Tunisia Travels made everything seamless."</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/100?img=1" alt="Client">
+                        <div>
+                            <h4>Sarah Johnson</h4>
+                            <span>United States</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Sidi Bou Said exceeded all expectations! The blue and white architecture, the Mediterranean views - everything was perfect. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/100?img=33" alt="Client">
+                        <div>
+                            <h4>Marc Dubois</h4>
+                            <span>France</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"The cultural tour through Tunis and Carthage was enlightening. We learned so much about Tunisia's rich history. Professional service throughout!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/100?img=27" alt="Client">
+                        <div>
+                            <h4>Emma Schmidt</h4>
+                            <span>Germany</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1609137144813-7d9921338f24?w=800" alt="Tunisia">
+                    <div class="about-badge">
+                        <span class="badge-number">15+</span>
+                        <span class="badge-text">Years of Excellence</span>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <span class="section-tag">About Us</span>
+                    <h2 class="section-title">Your Gateway to Tunisian Wonders</h2>
+                    <p>Founded in 2011, Tunisia Travels has been crafting extraordinary journeys through the diverse landscapes and rich culture of Tunisia. From the golden sands of the Sahara to the turquoise waters of the Mediterranean, we offer authentic experiences that showcase the best of our beautiful country.</p>
+                    <p>Our team of passionate local experts ensures every trip is memorable, safe, and filled with genuine Tunisian hospitality. We don't just show you Tunisia – we help you live it.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>50,000+</h3>
+                            <p>Happy Travelers</p>
+                        </div>
+                        <div class="stat">
+                            <h3>250+</h3>
+                            <p>Tour Packages</p>
+                        </div>
+                        <div class="stat">
+                            <h3>98%</h3>
+                            <p>Satisfaction Rate</p>
+                        </div>
+                    </div>
+                    <button class="btn-primary">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <i class="fas fa-envelope-open-text"></i>
+                    <div>
+                        <h3>Subscribe to Our Newsletter</h3>
+                        <p>Get exclusive deals and travel inspiration delivered to your inbox</p>
+                    </div>
+                </div>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get in Touch</span>
+                <h2 class="section-title">Plan Your Next Adventure</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>Avenue Habib Bourguiba, Tunis 1001, Tunisia</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+216 71 123 456</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>info@tunisiatravels.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Working Hours</h4>
+                            <p>Mon - Sat: 9:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-row">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-row">
+                        <input type="tel" placeholder="Phone Number" required>
+                        <select required>
+                            <option value="">Select Package</option>
+                            <option>Sahara Adventure</option>
+                            <option>Coastal Escape</option>
+                            <option>Cultural Heritage</option>
+                            <option>Custom Tour</option>
+                        </select>
+                    </div>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-globe-africa"></i>
+                        <span>Tunisia<span class="highlight">Travels</span></span>
+                    </div>
+                    <p>Your trusted partner for exploring the wonders of Tunisia. Creating unforgettable memories since 2011.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#packages">Packages</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Popular Tours</h4>
+                    <ul>
+                        <li><a href="#">Sahara Desert</a></li>
+                        <li><a href="#">Sidi Bou Said</a></li>
+                        <li><a href="#">Carthage Tours</a></li>
+                        <li><a href="#">Djerba Island</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Tunisia Travels. All rights reserved. Crafted with <i class="fas fa-heart"></i> in Tunisia</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
